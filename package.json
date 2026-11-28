@@ -1,0 +1,11 @@
+{
+  "name": "tdd-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hooks that block AI coding agents from writing production code before a failing test (Claude Code, Codex, Antigravity)",
+  "scripts": {
+    "test": "node --test hooks/tdd-hooks.test.cjs install.test.cjs",
+    "install-hooks": "node install.cjs"
+  },
+  "engines": { "node": ">=22" }
+}
