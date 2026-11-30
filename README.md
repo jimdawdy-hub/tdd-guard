@@ -20,11 +20,11 @@ Only code files are checked (`ts js py go rs rb php cs java kt swift c cpp ...`)
 
 ## Setup (per machine / VM)
 
-Requirements: Node >= 22, `gh` logged in (the repo is private), and at least one of Claude Code, Codex, Antigravity already installed
+Requirements: Node >= 22, and at least one of Claude Code, Codex, Antigravity already installed
 (i.e. `~/.claude`, `~/.codex`, `~/.gemini/config` exist).
 
 ```bash
-gh repo clone jimdawdy-hub/tdd-guard ~/Projects/tdd-guard   # or: git clone https://github.com/jimdawdy-hub/tdd-guard (needs a token)
+git clone https://github.com/jimdawdy-hub/tdd-guard.git ~/Projects/tdd-guard
 cd ~/Projects/tdd-guard
 npm test                                                    # optional sanity check
 node install.cjs --node "$(command -v node)"                # use a stable path, e.g. ~/.local/bin/node, not a versioned one

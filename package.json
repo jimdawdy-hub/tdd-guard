@@ -1,6 +1,7 @@
 {
   "name": "tdd-guard",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "Hooks that block AI coding agents from writing production code before a failing test (Claude Code, Codex, Antigravity)",
   "scripts": {
